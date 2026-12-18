@@ -1,0 +1,31 @@
+Homework:
+
+Experiment with adding more features to the Mini Dictionary App:
+
+Allow users to check if a word exists in the dictionary.
+
+Add functionality to clear the entire dictionary.
+
+Write a script to count the number of words in the dictionary.
+
+Additional Questions:
+
+   1. Student Marks App: Write a program that:
+
+             a) Adds a student name and marks
+
+             b) Prints the marks if the student exists
+
+   2. Login System App: Store usernames and passwords in the dictionary and Check login validity.
+
+   3. Create a Phone Book App which allows to :
+
+             a) Add contact
+
+             b) Search contact
+
+             c) Exit
+
+   4. Create a Game High-Score Tracker App with  add score, view score and Exit options.
+
+   5. Create Classroom Attendance app, that accepts the students’ names and their attendance (Present or Absent) as input. At the end of the program it displays the total number of Present - Absent  students.

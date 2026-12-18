@@ -1,0 +1,33 @@
+Homework:
+
+Extend Recipe Converter into a general-purpose unit conversion calculator.
+
+Include conversions for length (meters to feet, inches to centimeters), weight (kilograms to pounds), and temperature (Celsius to Fahrenheit).
+
+Allow the user to select the conversion type from a menu and perform multiple conversions
+
+Additional Questions:
+
+1. Distance Converter app: Convert:
+
+kilometers → meters
+meters → centimeters
+centimeters → millimeters
+2. Time Converter app: Convert:
+
+hours → minutes
+minutes → seconds
+seconds → hours
+3. Temperature Converter: Convert:
+
+Celsius → Fahrenheit
+Fahrenheit → Celsius
+4. Shopping Bill Calculator: Menu options:
+
+Add item price
+Apply discount (%)
+Calculate final bill
+5. School Marks Converter app: Convert:
+
+marks → percentage
+percentage → grade

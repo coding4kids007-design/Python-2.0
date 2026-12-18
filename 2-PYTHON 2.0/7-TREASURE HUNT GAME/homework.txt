@@ -1,0 +1,62 @@
+Homework:
+
+Challenge Task 1: Modify the game to a larger 10x10 grid.
+
+Challenge Task 2: Add a scoring system where the player loses points for each incorrect guess.
+
+Challenge Task 3: Add more treasures and allow the player to find all of them.
+
+Bonus Task: Display a visual marker (e.g., 'X') on the grid for previous guesses.
+
+Additional Questions:
+
+Alien Signal Locator 👽
+Goal: Find the hidden alien signal on a 6×6 space radar.
+
+Gameplay:
+
+Grid represents space
+Alien signal is randomly placed
+Player enters coordinates
+Hints: “Signal stronger north-east”
+
+    2. Pirate Map Explorer 
+
+Goal: Find buried pirate gold before running out of attempts.
+
+Gameplay:
+
+Ocean map (5×5 grid)
+Player gets only 7 attempts
+Grid updates with  for wrong guesses
+Hint: “Sail west”
+   3. Fire Escape Drill
+
+Goal: Locate the safest exit in a burning building.
+
+Gameplay:
+
+Grid = building layout
+Exit randomly placed
+Player navigates by guessing cells
+Hints: “Exit is closer”
+   4. Lost Satellite Finder 
+
+Goal: Find a lost satellite drifting in space.
+
+Gameplay:
+
+Space grid
+Satellite placed randomly
+Player scans coordinates
+Hints: “Signal drifting south”
+  5. Hidden Virus Detector 
+
+Goal: Locate the virus source in a lab.
+
+Gameplay:
+
+Lab grid
+Virus source randomly placed
+Player tests cells
+Hint: “Contamination level rising nearby”
